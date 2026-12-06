@@ -5,8 +5,6 @@
 [![WebCodecs](https://img.shields.io/badge/WebCodecs-mp4%20export-4285F4?logo=googlechrome&logoColor=white)](https://developer.mozilla.org/docs/Web/API/WebCodecs_API)
 [![mp4-muxer](https://img.shields.io/badge/mp4--muxer-5.2.2-555555)](https://github.com/Vanilagy/mp4-muxer)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-CDN-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![No Build](https://img.shields.io/badge/build-not%20required-2EA44F)](#4-実行方法)
-[![Last Commit](https://img.shields.io/github/last-commit/nullhodo/apple-peeling-loop)](https://github.com/nullhodo/apple-peeling-loop/commits/main)
 
 りんごの皮と果肉が、切れ目なく無限に剥かれ続ける p5.js (WebGL) のループアニメーション
 
